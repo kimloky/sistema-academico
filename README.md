@@ -1,2 +1,2 @@
-# sistema-academico
-Projeto acadêmico para disciplina de Gerência de Configuração
+# Sistema academico - modulo de notas e login integrados
+
